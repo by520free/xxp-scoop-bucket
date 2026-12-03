@@ -1,12 +1,12 @@
 {
-    "version": "0.2.1",
+    "version": "0.3.0",
     "description": "A tiny, fast container runtime for Windows (via WSL2) — a lightweight Docker Desktop alternative that speaks the Docker Engine API",
     "homepage": "https://runkiri.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/libracoder/kiri/releases/download/v0.2.1/Kiri-0.2.1-x86_64.msi",
-            "hash": "784314423a5f4723415d7ca08799d3700399a8e3f9d8d026b18a5b15cdfeccf5"
+            "url": "https://github.com/libracoder/kiri/releases/download/v0.3.0/Kiri-0.3.0-x86_64.msi",
+            "hash": "54a4908b9d8818cf6d5c6d9d4e4574513bf67e04463794c4587c68d6a83c5de7"
         }
     },
     "extract_dir": "LocalApp\\Kiri",
