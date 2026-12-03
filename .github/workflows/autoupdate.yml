@@ -1,0 +1,21 @@
+name: autoupdate
+
+on:
+  schedule:
+    - cron: "20 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  autoupdate:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update manifests
+        uses: ScoopInstaller/GithubActions@main
+        if: github.ref == 'refs/heads/main'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SKIP_UPDATED: "1"

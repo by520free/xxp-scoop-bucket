@@ -23,7 +23,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/libracoder/kiri/releases/download/v$version/Kiri-$version-x86_64.msi"
+                "url": "https://github.com/libracoder/kiri/releases/download/v$version/Kiri-$version-x86_64.msi",
+                "hash": {
+                    "url": "https://github.com/libracoder/kiri/releases/expanded_assets/v$version",
+                    "find": "Kiri-$version-x86_64\\.msi[\\s\\S]*?sha256:([0-9a-f]{64})"
+                }
             }
         }
     },

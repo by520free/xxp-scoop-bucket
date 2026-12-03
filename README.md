@@ -31,6 +31,8 @@ scoop install xxp-scoop-bucket/openbar
 
 ## 维护说明
 
-- **新版本检测**：`scoop update` 会通过各 manifest 里的 `checkver` 自动发现 grclean / pulse / kiri / arke / openbar 的新版本。
-- **更新 manifest**：发布新版本后，修改 `bucket/<app>.json` 的 `version` 与 `hash`（setup.exe 的 sha256，可在 Release 资产页或 `releases/expanded_assets/vX.Y.Z` 页面找到），提交即可。`autoupdate` 会自动拼接下载 URL 并提取哈希。
-- **新增软件**：在 `bucket/` 目录下新建 `<app-name>.json`（参考官方 [BucketTemplate](https://github.com/ScoopInstaller/BucketTemplate)）。
+- **自动更新**：`.github/workflows/autoupdate.yml` 定时任务每 3 小时运行一次，用各 manifest 的 `checkver` + `autoupdate` 自动探测上游新版、更新 `version`/`hash` 并提交。上游发布新版后通常几小时内本仓库就会跟上，无需手动干预。也可在 GitHub Actions 页面手动触发（workflow_dispatch）。
+- **用户端升级**：`scoop update` 拉取本仓库最新 manifest 后，再运行 `scoop update <app>` 即可升级已装软件。
+- **更新原理**：每个 manifest 的 `checkver` 负责探测版本号，`autoupdate` 负责按 `$version` 拼接新的下载 URL 并从 Release 资产页（`releases/expanded_assets/vX.Y.Z`）正则提取 sha256。新增软件时务必把这两项和哈希提取规则配齐，否则自动更新会写出错误哈希。
+- **手动更新**：如需立即更新，改 `bucket/<app>.json` 的 `version` 与 `hash`（在 Release 资产页找 sha256），提交即可。
+- **新增软件**：在 `bucket/` 目录下新建 `<app-name>.json`（参考官方 [BucketTemplate](https://github.com/ScoopInstaller/BucketTemplate)），照现有 manifest 配好 `checkver`/`autoupdate`。
