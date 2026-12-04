@@ -1,12 +1,12 @@
 {
-    "version": "0.12.0",
+    "version": "0.12.14",
     "description": "开源免费的 TradingView 桌面替代品：Go + MyGo 原生构建（无 Electron/WebView），支持加密货币、期货、外汇与股票图表、Pine Script v5/v6、41 种布局、价格提醒与 K 线回放。",
     "homepage": "https://github.com/margbug01/OpenBar",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/margbug01/OpenBar/releases/download/v0.12.0/OpenBar.exe#/OpenBar.exe",
-            "hash": "6830c8fb0c795ada0bfdea8983859b209f5ecbb97f23ace63779a1ea6f29ddcd"
+            "url": "https://github.com/margbug01/OpenBar/releases/download/v0.12.14/OpenBar.exe#/OpenBar.exe",
+            "hash": "28b03b038ad78a8b93344dab097c271fd4212eb997a3dac281375d31dfdab668"
         }
     },
     "bin": "OpenBar.exe",
