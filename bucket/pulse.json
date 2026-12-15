@@ -1,12 +1,12 @@
 {
-    "version": "1.0.62",
+    "version": "1.0.64",
     "description": "为 Windows 打造的现代文件管理器：多标签/多窗格、全盘索引与拼音搜索、空格快速预览、暂存盘与可自定义外观。C++/Win32 原生应用（仅 Windows x64）。",
     "homepage": "https://github.com/jimmgreen/pulse",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jimmgreen/pulse/releases/download/v1.0.62/PulseSetup-1.0.62.exe",
-            "hash": "951b5d2a88418965638189da08a2d8fb17e53fc5a5298f4be8e5e49ed1a9e117",
+            "url": "https://github.com/jimmgreen/pulse/releases/download/v1.0.64/PulseSetup-1.0.64.exe",
+            "hash": "7f7c78a87178ea54b7ba20e95a5d4464079ef0538b8d2affc7f7ae5214200d2d",
             "installer": {
                 "args": [
                     "/VERYSILENT",
